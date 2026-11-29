@@ -218,3 +218,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Overlap check caught a "crazy week… is an answer" T line, a "make you earn the next text" M line, a near-copy "I stopped explaining why small things matter" S line, an "I'll book it" HE translator, a "work schedule / building my week" HE translator, a "Leaving now / Outside" T2 line, a "calls when he says" M2 list, a grand-gesture W line, an "in January" slide and a whole attention-vs-effort thread (used before); all replaced before rendering. Audio -17.7 dB; frames clean.
 - Error posts in last 24 h: none.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Theme calendar ends Dec 6; Monday Nov 30 weekly check must pick the Dec 7 – Dec 13 theme.
+
+## 2026-11-29 (daily run)
+- **Facebook page still not in Buffer** (twenty-second day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Owner needs to reconnect the Dateunoa page. Nov 15 – Dec 6 Facebook reels/carousels are rendered and in the repo, ready to schedule once it is back.
+- Scheduled 2026-12-06 (promo women_page; effort & consistency, day 7) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Nov 30 – Dec 5 IG checked: 12/12 each. Schedule filled through 2026-12-06 (IG only).
+- Overlap check caught a "paragraphs → lol" T line, a "4-paragraph / nice" T2 line, a "believe it the first time" S line, an "I moved my gym day" HE translator (word-overlap script missed it; grep caught it), a "consistency is the most attractive thing" W line, a "send me the list" HE translator, a "You don't have to…" SHE translator, a "makes her stay" closer, a "What you think she noticed" thread (used before), the water-glass, last-slice and warm-up-the-car slides and an "effort is not a phase" title; all replaced before rendering. Audio -17.4 dB; frames clean.
+- Error posts in last 24 h: none.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Theme calendar ends Dec 6; Monday Nov 30 weekly check must pick the Dec 7 – Dec 13 theme.
