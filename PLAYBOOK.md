@@ -77,6 +77,7 @@ Each week leans on one topic across all pillars, so the feed tells a story and t
 | Nov 20 – Nov 22 | Holiday season: "send it to the group chat" gift angle | Bundle ($56) |
 | Nov 23 – Nov 29 | Mixed signals & situationships again (picked at the Nov 16 weekly check: best week so far by shares+saves) | What Do Men Want? |
 | Nov 30 – Dec 6 | Effort, consistency & what men/women actually notice again (picked at the Nov 23 weekly check: best per-post shares+saves of the Nov 16–22 data, 0.33/post vs 0.17 for the holiday days) | What Do Women Want? |
+| Dec 7 – Dec 13 | Mixed signals & situationships again (picked at the Nov 30 weekly check: Nov 23–29 situationship week 0.31 shares+saves/post vs 0.33 for the Nov 16–19 effort days, a tie; situationships alternate with effort as the two best themes, slow replies was the weakest week) | What Do Men Want? |
 After Nov 22, repeat the cycle with the Monday analytics deciding the order.
 
 ## Visual style (tools/make_post.py — don't change it)
