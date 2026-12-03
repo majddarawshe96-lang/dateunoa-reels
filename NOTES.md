@@ -249,3 +249,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Overlap check caught an "I don't want to ruin what we have" HE translator (near-copy), "bad at labels" (labels translators used), a typed-and-deleted paragraph T2 line, a New Year's SHE translator and "I'm not in a rush" / "work party" SHE openers (all used), a "Doesn't flinch at us… That's the minimum" list, "Stuck between…" and "group chat"/"guessing" B lines, "Silence was an answer", "Mixed signals are a clear signal" title, "sweet in person, vague by text", "Let's not put pressure on it" and a Week 4 situationship timeline thread (format and lines used); all replaced before rendering. Audio -18.0 dB; frames clean.
 - Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels.
+
+## 2026-12-03 (daily run)
+- **Facebook page still not in Buffer** (twenty-sixth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Owner needs to reconnect the Dateunoa page. Nov 15 – Dec 10 Facebook reels/carousels are rendered and in the repo, ready to schedule once it is back.
+- Scheduled 2026-12-10 (promo men_cover; mixed signals & situationships, cycle 3, day 4) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 4–9 IG checked: 12/12 each. Schedule filled through 2026-12-10 (IG only).
+- Overlap check caught a "liked a photo of mine from … at 2am" T line (near-copy of the 2019 "archaeology" line), a "someone who's on the way" S line (near "someone who's on their way") and a "That's a man who chose" closer (too close to Dec 9's "a man who's decided"); all replaced before rendering. Audio -17.3 dB; frames clean.
+- Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels.
