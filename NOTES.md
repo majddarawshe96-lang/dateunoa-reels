@@ -263,3 +263,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Overlap check caught a story-replies-vs-texts T line (near-copy), "a man who's serious doesn't keep you…" M opener, an "I stopped asking 'what are we?'" S line, "going with the flow" and "day by day" HE translators, a "keeping it casual / also me" T2 format, "nothing to decode" closer, "Unpopular opinions about…" title, shrinking-needs, scare-him-off, speech and "right person won't make…" slides; all replaced before rendering. Audio -17.7 dB; frames clean.
 - Error posts in last 24 h: Dec 4 18:45 SHE reel (reels/2026-12-04/dq_07.mp4) failed with Buffer "unknown error"; video checked fine (200, h264 1080x1920 + aac), rescheduled to Dec 4 22:30. Next run: confirm it sent.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels.
+
+## 2026-12-05 (daily run)
+- **Facebook page still not in Buffer** (twenty-eighth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Owner needs to reconnect the Dateunoa page. Nov 15 – Dec 12 Facebook reels/carousels are rendered and in the repo, ready to schedule once it is back.
+- Scheduled 2026-12-12 (promo bundle; mixed signals & situationships, cycle 3, day 6) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 6–11 IG checked: 12/12 each. Schedule filled through 2026-12-12 (IG only).
+- Overlap check caught a stories-vs-texts T line, "doesn't make you guess" M opener, "Let's not overthink it" and "You know I care about you" HE translators, "we don't need labels" SHE, "Plans with a date on them" list, "we're just vibing" W line, meme T2, "decode" B line, a stages-of-waiting thread (format used) and an "after the holidays" slide; all replaced before rendering. Fixed an orphan "restaurant," line in dq_01 and re-rendered. Audio -18.0 dB; frames clean.
+- Dec 4 22:30 rescheduled SHE reel (dq_07) confirmed sent 22:32. Error posts in last 24 h: none.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 7 weekly check must pick the Dec 14 – Dec 20 theme.
