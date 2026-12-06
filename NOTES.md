@@ -270,3 +270,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Overlap check caught a stories-vs-texts T line, "doesn't make you guess" M opener, "Let's not overthink it" and "You know I care about you" HE translators, "we don't need labels" SHE, "Plans with a date on them" list, "we're just vibing" W line, meme T2, "decode" B line, a stages-of-waiting thread (format used) and an "after the holidays" slide; all replaced before rendering. Fixed an orphan "restaurant," line in dq_01 and re-rendered. Audio -18.0 dB; frames clean.
 - Dec 4 22:30 rescheduled SHE reel (dq_07) confirmed sent 22:32. Error posts in last 24 h: none.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 7 weekly check must pick the Dec 14 – Dec 20 theme.
+
+## 2026-12-06 (daily run)
+- **Facebook page still not in Buffer** (twenty-ninth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Owner needs to reconnect the Dateunoa page. Nov 15 – Dec 13 Facebook reels/carousels are rendered and in the repo, ready to schedule once it is back.
+- Scheduled 2026-12-13 (promo men_page; mixed signals & situationships, cycle 3, day 7) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 12 IG checked: 12/12 (Dec 7–11 were 12/12 at yesterday's check). Schedule filled through 2026-12-13 (IG only).
+- Overlap check caught a near-copy "Do whatever you want this weekend" SHE translator, "Real interest doesn't come in seasons" M line, coffee-order and met-his-friends slides, the "Situationship phrases, translated" title, "Let's not rush it" / "not looking for anything" translations, a "clarity isn't pressure" closer and a "we'll see" W line; all replaced before rendering. Audio -17.3 dB; frames clean.
+- Error posts in last 24 h: none.
+- Theme calendar ends Dec 13: Monday Dec 7 weekly check must pick Dec 14 – Dec 20 (situationships ran this week, so effort/consistency is next by the alternation rule unless the data says otherwise). Still pending owner decision: 14:00 PROMO slot swap and carousels → reels.
