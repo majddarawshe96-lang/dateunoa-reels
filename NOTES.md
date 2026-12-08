@@ -287,3 +287,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - By theme: effort week Nov 30 – Dec 6 38 shares+saves / 84 posts (0.45/post), best week yet, vs 0.31 for the Nov 23–29 situationship week. Alternation holds: Dec 14 – Dec 20 = effort & consistency (added to PLAYBOOK).
 - By slot (shares+saves / views): SHE 6 / 1.0k, W 7 / 2.3k, S 6 / 0.8k, T 6 / 1.0k (Dec 2 08:15 top saver/sharer, 4), M2 5 / 1.1k, T2 2, HE 2, M 2, B 1, **PROMO 0 / 540 (last for the sixth week running)**, thread carousels 0 / ~6 views each.
 - Decisions: keep leaning on SHE translators, W "Men: …" lines and S standards; M (09:45) and HE stayed low two weeks running (HE 0 → 2, M 3 → 2), watch them next week before swapping slots. Still pending owner decision (not applied, changes the slot plan and tools): swap the 14:00 PROMO slot (zero shares+saves six weeks running) for a second W/SHE reel with the promo in captions, and turn thread carousels into reels (they reach almost nobody). Theme calendar ends Dec 20; Monday Dec 14 weekly check must pick Dec 21 – Dec 27.
+
+## 2026-12-08 (daily run)
+- **Facebook page still not in Buffer** (thirty-first day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Owner needs to reconnect the Dateunoa page. Nov 15 – Dec 15 Facebook reels/carousels are rendered and in the repo, ready to schedule once it is back.
+- Scheduled 2026-12-15 (promo textback; effort, consistency & what men/women notice, cycle 3, day 2) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 14 IG checked: 12/12 (Dec 8–13 were 12/12 at yesterday's check). Schedule filled through 2026-12-15 (IG only).
+- Overlap check caught a "consistency isn't boring" M line (near-copy), the difficult-coworker W line, a soup T line, a charger T line, "remind him you exist", "matching energy isn't petty" and dentist-appointment slides; all replaced before rendering. Audio -17.9 dB; frames clean.
+- Error posts in last 24 h: none.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 14 weekly check must pick Dec 21 – Dec 27.
