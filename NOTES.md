@@ -294,3 +294,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Overlap check caught a "consistency isn't boring" M line (near-copy), the difficult-coworker W line, a soup T line, a charger T line, "remind him you exist", "matching energy isn't petty" and dentist-appointment slides; all replaced before rendering. Audio -17.9 dB; frames clean.
 - Error posts in last 24 h: none.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 14 weekly check must pick Dec 21 – Dec 27.
+
+## 2026-12-09 (daily run)
+- **Facebook page still not in Buffer** (thirty-second day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Owner needs to reconnect the Dateunoa page. Nov 15 – Dec 16 Facebook reels/carousels are rendered and in the repo, ready to schedule once it is back.
+- Scheduled 2026-12-16 (promo men_page2; effort, consistency & what men/women notice, cycle 3, day 3) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 15 IG checked: 12/12 (Dec 10–14 were 12/12 at earlier checks). Schedule filled through 2026-12-16 (IG only).
+- Overlap check caught the "he thinks / she notices" thread format (used), a second-date slide, a "where you stand" M line, "rehearsing" M line, a "week one" M2 list, an "ask twice" SHE ending and a "presentation" slide; all replaced before rendering. Audio -18.0 dB; frames clean.
+- Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 14 weekly check must pick Dec 21 – Dec 27.
