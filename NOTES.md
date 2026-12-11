@@ -308,3 +308,12 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Overlap check caught chemistry-vs-consistency and "call you at 8" threads (used), "wyd at 11pm", soup/noodles, grocery-list HE, "puts you on his calendar", "same man on Tuesday", wobbly chair, "leaving now", sidewalk, "says we", "plans the next date before this one ends" and "doesn't save his best for the first month" lines; all replaced before rendering. Audio -17.9 dB; frames clean.
 - **Facebook page still not in Buffer** (thirty-third day).
 - Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
+
+## 2026-12-11 (daily run)
+- **Buffer limit is back:** get_account shows scheduledPosts 5000 again (was 10 yesterday), and Buffer accepted new posts.
+- Scheduled 2026-12-17 (content from yesterday, no re-render) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors.
+- Scheduled 2026-12-18 (promo men_cover; effort, consistency & what men/women notice, cycle 3, day 5) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 15–16 IG checked: 12/12. Schedule filled through 2026-12-18 (IG only).
+- Overlap check caught the squeaky-cabinet HE idea, "Landed?" T line, "I stopped explaining" S line, a "get off work / building my week" HE near-copy, "Asks. Plans. Shows up." list format, "big ask / baseline" line, the "Attention vs effort" thread and "Unpopular opinions about effort" title (both used), "watched your story" and "friends stopped asking" slides; all replaced before rendering. Audio -18.0 dB; frames clean.
+- **Facebook page still not in Buffer** (thirty-fourth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG).
+- Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 14 weekly check must pick Dec 21 – Dec 27.
