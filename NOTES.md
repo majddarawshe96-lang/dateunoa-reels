@@ -317,3 +317,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - **Facebook page still not in Buffer** (thirty-fourth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG).
 - Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 14 weekly check must pick Dec 21 – Dec 27.
+
+## 2026-12-12 (daily run)
+- Scheduled 2026-12-19 (promo women_cover; effort, consistency & what men/women notice, cycle 3, day 6) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 13–18 IG checked: 12/12 each. Schedule filled through 2026-12-19 (IG only).
+- Overlap check caught a near-copy "I'm not asking for more / same amount" S line, "You remembered?" SHE translator, "I moved my gym day" and "pick the restaurant" HE ideas, "That's just ready" ending, a "relax around you" W ending, "how did the thing go" T/slide, and the "costs attention", "before you have to ask", "introduces you by name", "sorry without but", "long message" and "small promises" slides; all replaced before rendering. Audio -17.3 dB; frames clean.
+- **Facebook page still not in Buffer** (thirty-fifth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Buffer limit still fine (scheduledPosts 5000).
+- Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 14 weekly check must pick Dec 21 – Dec 27.
