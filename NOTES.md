@@ -331,3 +331,13 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - **Facebook page still not in Buffer** (thirty-sixth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Buffer limit fine (scheduledPosts 5000).
 - Error posts in last 24 h: none.
 - Monday Dec 14 weekly check must pick the Dec 21 – Dec 27 theme (add it to PLAYBOOK) before Dec 21 content is written. Still pending owner decision: 14:00 PROMO slot swap and carousels → reels.
+
+## 2026-12-14 (Mon) weekly check + daily run
+- Scheduled 2026-12-21 (promo men_page; effort & consistency, holiday-week edition, day 1) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 15–20 IG checked: 12/12 each. Schedule filled through 2026-12-21 (IG only).
+- Overlap check caught a "asks which days you're with your family" M near-copy, the "which relative stresses you out" slide, "What effort looks like" and "Holiday texts, translated" titles, "asks about your plans" and "texts on the day" slides, and a "What are you doing for New Year's?" translation (exact idea already used); all replaced before rendering. Audio -18.0 dB; frames clean.
+- Error posts in last 24 h: 1 (Dec 14 08:15 IG reel, "issue with this social network, retry later"). Rescheduled to Dec 14 22:30.
+- **Facebook page still not in Buffer** (thirty-seventh day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Buffer limit fine (scheduledPosts 5000).
+- Weekly data (Buffer, our IG posts Dec 7–13, 84 sent with metrics): 10.1k views, 8.4k reach, 8 shares, 13 saves, 0 comments, 54 likes (last week 10.7k views, 38 shares+saves). Views flat (-6%), shares+saves down 45% to 21. Dec 7 SHE reel 1.4k views was again the only breakout.
+- By theme: situationship week Dec 7–13 0.25 shares+saves/post vs 0.45 for the Nov 30 – Dec 6 effort week. Effort has won both head-to-heads, so Dec 21 – Dec 27 = effort & consistency again, holiday-week edition (added to PLAYBOOK).
+- By slot (shares+saves / views): S 5 / 0.8k, T2 5 / 0.9k, M 4 / 1.0k, T 3 / 0.9k, SHE 2 / 2.2k, HE 1, M2 1, W 0 / 0.9k, B 0, **PROMO 0 / 470 (seventh week running at zero)**, thread carousels 0 / ~5–9 views each.
+- Decisions: keep S, T and SHE strong. HE is low for the third week (0 → 2 → 1) and M recovered (2 → 4); W dropped to 0 after leading last week, watch it. Still pending owner decision (not applied): swap the 14:00 PROMO slot for a second SHE/S reel with the promo in the caption, and turn thread carousels into reels. Theme calendar ends Dec 27; Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
