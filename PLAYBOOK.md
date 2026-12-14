@@ -79,6 +79,7 @@ Each week leans on one topic across all pillars, so the feed tells a story and t
 | Nov 30 – Dec 6 | Effort, consistency & what men/women actually notice again (picked at the Nov 23 weekly check: best per-post shares+saves of the Nov 16–22 data, 0.33/post vs 0.17 for the holiday days) | What Do Women Want? |
 | Dec 7 – Dec 13 | Mixed signals & situationships again (picked at the Nov 30 weekly check: Nov 23–29 situationship week 0.31 shares+saves/post vs 0.33 for the Nov 16–19 effort days, a tie; situationships alternate with effort as the two best themes, slow replies was the weakest week) | What Do Men Want? |
 | Dec 14 – Dec 20 | Effort, consistency & what men/women actually notice again (picked at the Dec 7 weekly check: Nov 30 – Dec 6 effort week 0.45 shares+saves/post, best week yet, vs 0.31 for the Nov 23–29 situationship week; alternation holds) | What Do Women Want? |
+| Dec 21 – Dec 27 | Effort, consistency & what men/women actually notice, holiday-week edition (picked at the Dec 14 weekly check: Dec 7–13 situationship week 0.25 shares+saves/post vs 0.45 for the Nov 30 – Dec 6 effort week; effort has now beaten situationships twice, so it runs a second week, framed around holiday plans, family and gifts) | What Do Women Want? |
 After Nov 22, repeat the cycle with the Monday analytics deciding the order.
 
 ## Visual style (tools/make_post.py — don't change it)
