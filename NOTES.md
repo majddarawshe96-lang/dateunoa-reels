@@ -349,3 +349,11 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Error posts in last 24 h: none for dateunoa (one therichmath TikTok post failed on Buffer media processing; other brand, left alone).
 - **Facebook page still not in Buffer** (thirty-eighth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Nov 15 – Dec 22 Facebook content is rendered and in the repo. Buffer limit fine (scheduledPosts 5000).
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
+
+## 2026-12-16 (daily run)
+- Scheduled 2026-12-23 (promo textback; effort & consistency, holiday-week edition, day 3) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 17–22 IG checked: 12/12 each. Schedule filled through 2026-12-23 (IG only).
+- Overlap check caught a "save me a seat" slide and a "just a friend" T line; both replaced before rendering. Audio -17.3 to -17.5 dB; frames clean.
+- Error posts in last 24 h: none for dateunoa. One therichmath TikTok post (due Dec 15 18:45) is still in error on Buffer media processing; other brand, left alone.
+- **Facebook page still not in Buffer** (thirty-ninth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Facebook content through Dec 23 is rendered and in the repo. Buffer's plan limit is 4 channels and all 4 are used.
+- Media by URL still works in create_post.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
