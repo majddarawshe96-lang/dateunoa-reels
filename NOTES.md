@@ -365,3 +365,11 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - **Facebook page still not in Buffer** (fortieth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Facebook content through Dec 24 is rendered and in the repo.
 - Media by URL still works in create_post.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
+
+## 2026-12-18 (daily run)
+- Scheduled 2026-12-25 (promo women_page2; effort & consistency, holiday-week edition, day 5) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 19–24 IG checked: 12/12 each. Schedule filled through 2026-12-25 (IG only).
+- Overlap check caught an "It's okay, I know you're busy" SHE near-copy, a "listened in September/October" gift line, a "Tuesday like it still matters" M line, "Men, ... she'll remember" thread title, a "That's not a question" ending and a same-day "next year" double; all replaced before rendering. Audio -16.2 to -17.3 dB; frames clean.
+- Error posts in last 24 h: none.
+- **Facebook page still not in Buffer** (forty-first day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Facebook content through Dec 25 is rendered and in the repo.
+- Media by URL still works in create_post.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
