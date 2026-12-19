@@ -373,3 +373,11 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - **Facebook page still not in Buffer** (forty-first day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Facebook content through Dec 25 is rendered and in the repo.
 - Media by URL still works in create_post.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
+
+## 2026-12-19 (daily run)
+- Scheduled 2026-12-26 (promo men_cover; effort & consistency, holiday-week edition, day 6: the day after) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 20–25 IG checked: 12/12 each. Schedule filled through 2026-12-26 (IG only).
+- Overlap check caught an "ordinary days" S ending, an "Anyone can … on the big day" thread ending and a sweater line right after yesterday's sweater/receipt slide; all replaced before rendering. Audio -17.4 to -18.0 dB; frames clean.
+- Error posts in last 24 h: 1 dateunoa (Dec 19 15:45 IG reel dq_05, "stuck processing"). Rescheduled to Dec 19 22:30. One luciusorbit IG post (Krea video) also stuck processing; other brand, left alone.
+- **Facebook page still not in Buffer** (forty-second day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Facebook content through Dec 26 is rendered and in the repo.
+- Media by URL still works in create_post.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
