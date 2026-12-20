@@ -381,3 +381,12 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - **Facebook page still not in Buffer** (forty-second day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Facebook content through Dec 26 is rendered and in the repo.
 - Media by URL still works in create_post.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 21 weekly check must pick Dec 28 – Jan 3.
+
+## 2026-12-20 (daily run)
+- Scheduled 2026-12-27 (promo women_cover; effort & consistency, holiday-week edition, day 7: the in-between week) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 21–26 IG checked: 12/12 each. Schedule filled through 2026-12-27 (IG only).
+- Overlap check caught a "cousin you warned him about" slide, a "whatever you want / make a plan" translator slide and a "clearer next year" B line; all replaced before rendering. Earlier drafts also dropped NYE lines too close to "What are you doing for New Year's?" and "part of his new year". Audio -17.5 to -18.0 dB; frames clean.
+- Error posts in last 24 h: none.
+- **Facebook page still not in Buffer** (forty-third day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Facebook content through Dec 27 is rendered and in the repo.
+- Media by URL still works in create_post.
+- **No month theme set for Dec 28 onward.** Monday Dec 21 weekly check must pick Dec 28 – Jan 3 before the next run writes Dec 28.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels.
