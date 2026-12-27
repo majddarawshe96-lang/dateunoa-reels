@@ -390,3 +390,13 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Media by URL still works in create_post.
 - **No month theme set for Dec 28 onward.** Monday Dec 21 weekly check must pick Dec 28 – Jan 3 before the next run writes Dec 28.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels.
+
+## 2026-12-27 (daily run)
+- **No runs Dec 21–26** (no commits or notes those days), so the Monday Dec 21 weekly check was also skipped and nothing was scheduled past Dec 27. This run found Dec 28 – Jan 3 empty on Instagram.
+- Theme for Dec 28 – Jan 3 was unset; applied the playbook's alternation after two effort weeks: **mixed signals & situationships, New Year edition** (added to PLAYBOOK). Owner/Monday check can change it from Jan 1.
+- Scheduled 2026-12-28 (promo bundle), 2026-12-29 (men_page), 2026-12-30 (women_page) on Instagram: 10 reels + 2 thread carousels each (36 posts), all scheduled, no errors. Schedule filled through 2026-12-30 (IG only); Dec 31 – Jan 3 still empty (3-day cap), next runs fill them.
+- Overlap check caught a "you find out from him. First." M near-copy, an "I just got out of something" translator (same setup used), an "I'm not ready for a relationship" HE, "what he means / what she wants" B, "Mixed signals are a clear signal" M, "being the only one who picks the date" slide, "When can I see you?" slide, a "she needs to know" W ending, and same-run "better words" B lines; all replaced before rendering. Audio -17.3 to -18.0 dB; frames clean.
+- Error posts in last 24 h (and since Dec 20): none.
+- **Facebook page still not in Buffer** (fiftieth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Only Instagram was rendered/scheduled this run.
+- Media by URL still works in create_post.
+- Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 28 weekly check is due tomorrow.
