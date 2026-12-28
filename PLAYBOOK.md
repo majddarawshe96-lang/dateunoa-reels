@@ -54,7 +54,7 @@ The owner has approved every post in advance. Do not ask for approval; schedule 
 | 17:15 | T **Relatable texting** (funny, POV) | Book I | shared |
 | 18:45 | SHE **"She says / She means"** translator | Book III | commented |
 | 20:15 | M **Standards / certainty line** ("Real interest looks like…", lists) | Book II | saved |
-| 21:45 | B **Soft pitch** naming the collection | Bundle | clicked |
+| 21:45 | S **Self-respect #2** (from Jan 4, 2027: B soft pitch lost two weeks in a row, 0 shares+saves Dec 14–27, swapped to S, the best pillar; the caption still sells all 3 ebooks. Through Jan 3 this slot stays B) | Book I + collection | saved |
 | 10:30 | **Thread carousel 1** (images, not a reel) | by pillar | saved / shared |
 | 19:30 | **Thread carousel 2** | by pillar | commented |
 
@@ -81,6 +81,7 @@ Each week leans on one topic across all pillars, so the feed tells a story and t
 | Dec 14 – Dec 20 | Effort, consistency & what men/women actually notice again (picked at the Dec 7 weekly check: Nov 30 – Dec 6 effort week 0.45 shares+saves/post, best week yet, vs 0.31 for the Nov 23–29 situationship week; alternation holds) | What Do Women Want? |
 | Dec 21 – Dec 27 | Effort, consistency & what men/women actually notice, holiday-week edition (picked at the Dec 14 weekly check: Dec 7–13 situationship week 0.25 shares+saves/post vs 0.45 for the Nov 30 – Dec 6 effort week; effort has now beaten situationships twice, so it runs a second week, framed around holiday plans, family and gifts) | What Do Women Want? |
 | Dec 28 – Jan 3 | Mixed signals & situationships, New Year edition (set by the Dec 27 daily run: the Dec 21 weekly check never ran, so the playbook's alternation rule was applied after two effort weeks; the Dec 28 Monday check can confirm or change it from Jan 1) | What Do Men Want? |
+| Jan 4 – Jan 10 | Effort, consistency & what men/women actually notice, new-year edition (picked at the Dec 28 weekly check: Dec 14–20 effort 0.27 shares+saves/post and Dec 21–27 holiday effort 0.21 vs Dec 7–13 situationships 0.25, a tie, so the alternation rule decides after the Dec 28 – Jan 3 situationship week) | What Do Women Want? |
 After Nov 22, repeat the cycle with the Monday analytics deciding the order.
 
 ## Visual style (tools/make_post.py — don't change it)

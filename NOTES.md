@@ -400,3 +400,17 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - **Facebook page still not in Buffer** (fiftieth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG; all 4 plan channels used). Only Instagram was rendered/scheduled this run.
 - Media by URL still works in create_post.
 - Still pending owner decision: 14:00 PROMO slot swap and carousels → reels. Monday Dec 28 weekly check is due tomorrow.
+
+## 2026-12-28 (daily run + Monday weekly check)
+- Scheduled 2026-12-31 (promo textback; NYE), 2027-01-01 (women_cover), 2027-01-02 (bundle) on Instagram: 10 reels + 2 thread carousels each (36 posts), all scheduled, no errors. Dec 29–30 IG checked: 12/12 each; Dec 28 11 sent + 1 scheduled. Schedule filled through 2027-01-02 (IG only); Jan 3–4 next run.
+- Overlap check caught a "keeping my options open" HE, a "how your day was, then listens" slide, a same-day double "doesn't need a resolution", a "new year, same question" B and a "stop guessing / three short ebooks" B, and a whole "Signs you're in a situationship" thread already used (replaced with an "unpopular opinion: closure" thread). Audio -17.3 to -17.7 dB; frames clean.
+- Error posts in last 24 h: none.
+- **Facebook page still not in Buffer** (fifty-first day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Only Instagram rendered/scheduled.
+- Media by URL still works in create_post.
+- **Weekly check (Buffer metrics, IG):**
+  - Dec 14–20 (effort): 84 posts, 9,371 views, 9 shares, 14 saves, 0 comments, 0 follows → 0.27 shares+saves/post.
+  - Dec 21–27 (effort, holiday edition): 84 posts, 9,305 views, 9 shares, 9 saves, 0 comments, 0 follows → 0.21/post.
+  - Reels average ~140 views; **thread carousels ~5 views each (14 carousels/week, 0 shares/saves both weeks)**; PROMO reels ~70 views, 0 shares+saves both weeks; B soft pitch 0 both weeks.
+  - Best slots over the two weeks (shares+saves): S 8, M 09:45 7, SHE 7, M 20:15 6, T 17:15 5. Top posts: S "Screenshot this before you settle…" (Dec 19), T 17:15 group-chat (Dec 21), SHE translators.
+  - Decisions: Jan 4–10 theme = effort & consistency, new-year edition (tie → alternation). Per the two-weeks rule, the 21:45 B slot becomes a second S reel from Jan 4 (captions still sell all 3 ebooks). Write more S certainty/standards lines and SHE translators.
+  - **Needs owner decision (stronger data now):** carousels get almost no reach (~5 views) — recommend replacing the 2 daily carousels with 2 more reels; PROMO 14:00 reels get half the views and no saves — recommend a SHE/S reel with the promo in the caption instead.
