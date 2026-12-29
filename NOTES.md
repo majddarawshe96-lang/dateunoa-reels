@@ -414,3 +414,11 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
   - Best slots over the two weeks (shares+saves): S 8, M 09:45 7, SHE 7, M 20:15 6, T 17:15 5. Top posts: S "Screenshot this before you settle…" (Dec 19), T 17:15 group-chat (Dec 21), SHE translators.
   - Decisions: Jan 4–10 theme = effort & consistency, new-year edition (tie → alternation). Per the two-weeks rule, the 21:45 B slot becomes a second S reel from Jan 4 (captions still sell all 3 ebooks). Write more S certainty/standards lines and SHE translators.
   - **Needs owner decision (stronger data now):** carousels get almost no reach (~5 views) — recommend replacing the 2 daily carousels with 2 more reels; PROMO 14:00 reels get half the views and no saves — recommend a SHE/S reel with the promo in the caption instead.
+
+## 2026-12-29 (daily run)
+- Scheduled 2027-01-03 (promo men_page; situationships New Year edition, day 7), 2027-01-04 (women_page; effort & consistency new-year edition, day 1, first workday back) and 2027-01-05 (textback; effort day 2) on Instagram: 10 reels + 2 thread carousels each (36 posts), all scheduled, no errors. Dec 30 – Jan 2 IG checked: 12/12 each. Schedule filled through 2027-01-05 (today+7, IG only).
+- 21:45 slot switched from B to a second S reel from Jan 4, per the Dec 28 weekly check (captions still list all 3 ebooks).
+- Overlap check caught a whole "consistency beats chemistry" thread (already used), "I don't want to ruin what we have" HE, "not one of many" SHE, "same man Monday morning / Saturday night" M, "difficult coworker" and "costs attention" slides, "introduces you by name", "stop rereading texts", "we should hang soon", "play it by ear", "fell asleep", "lol to her long message", "take your time / take mine" and "without being asked"; all replaced before rendering. Audio -17.3 to -17.9 dB; frames clean.
+- Error posts in last 24 h: none (only two old therichmath TikTok errors from Dec 12/15, other brand, left alone).
+- **Facebook page still not in Buffer** (fifty-second day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Only Instagram rendered/scheduled.
+- Still pending owner decision: replace the 2 daily carousels (~5 views each) with reels, and the 14:00 PROMO reel with a SHE/S reel + promo caption.
