@@ -422,3 +422,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Error posts in last 24 h: none (only two old therichmath TikTok errors from Dec 12/15, other brand, left alone).
 - **Facebook page still not in Buffer** (fifty-second day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Only Instagram rendered/scheduled.
 - Still pending owner decision: replace the 2 daily carousels (~5 views each) with reels, and the 14:00 PROMO reel with a SHE/S reel + promo caption.
+
+## 2026-12-30 (daily run)
+- Scheduled 2027-01-06 (promo men_page2; effort & consistency new-year edition, day 3) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Dec 31 – Jan 5 IG checked: 12/12 each. Schedule filled through 2027-01-06 (today+7, IG only).
+- Overlap check caught "same man in week twelve as week one" W, "Text me when you're home" HE, "It's okay, you were busy" SHE, "Consistency looks boring from the outside" M, "I moved my gym day" HE, "flight lands / at arrivals" M, dishes SHE, coffee order, "plans the next date before this one ends", "friends know your name", "last seen in months", "wobbly chair", phone charger, "arguments end with…", street side of the sidewalk, sister's exam, dentist appointment, last slice, "costs attention" (third time); all replaced before rendering. Effort/consistency lines are getting saturated, so lean on fresh specific scenes. Audio -15.9 to -18.0 dB; frames clean.
+- Error posts in last 24 h: none.
+- **Facebook page still not in Buffer** (fifty-third day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Only Instagram rendered/scheduled.
+- Still pending owner decision: replace the 2 daily carousels (~5 views each) with reels, and the 14:00 PROMO reel with a SHE/S reel + promo caption.
