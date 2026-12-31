@@ -429,3 +429,10 @@ Data: Buffer metrics for our sent posts Oct 26 – Nov 2 (81 IG, 81 FB; threads 
 - Error posts in last 24 h: none.
 - **Facebook page still not in Buffer** (fifty-third day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Only Instagram rendered/scheduled.
 - Still pending owner decision: replace the 2 daily carousels (~5 views each) with reels, and the 14:00 PROMO reel with a SHE/S reel + promo caption.
+
+## 2026-12-31 (daily run)
+- Scheduled 2027-01-07 (promo women_page2; effort & consistency new-year edition, day 4) on Instagram: 10 reels + 2 thread carousels (12 posts), all scheduled, no errors. Jan 1–6 IG checked: 12/12 each. Schedule filled through 2027-01-07 (today+7, IG only).
+- Overlap check caught "she isn't asking for a grand gesture / same effort" W, errands-on-my-route HE, blurry dog photo T, "Shows up when he said" list, "I'm not hard to love/keep", "Text me the name of that book" HE, "What time do you get off / building my evening" HE, "same man in January / on Saturday" W, a whole "what you think she noticed vs what she noticed" thread (already used), "how her day went, wait for the long answer", car door date one, squeaky cabinet, favorite snack and umbrella slides; all replaced before rendering. Two orphan words (dq_07, dq_08) fixed after the frame check. Audio -17.6 to -18.0 dB.
+- Error posts in last 24 h: none (only the two old therichmath TikTok errors, other brand, left alone).
+- **Facebook page still not in Buffer** (fifty-fourth day; list_channels: dateunoa IG, therichmath IG + TikTok, luciusorbit IG). Only Instagram rendered/scheduled.
+- Still pending owner decision: replace the 2 daily carousels (~5 views each) with reels, and the 14:00 PROMO reel with a SHE/S reel + promo caption.
